@@ -1,0 +1,6 @@
+const countdown = (n) => {
+  if (n < 1) {
+    return [];
+  }
+  return [n, ...countdown(n - 1)];
+};
